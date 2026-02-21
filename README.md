@@ -35,7 +35,7 @@
 }
 ```
 
-## api/classifier/healt/
+## api/classifier/health/
 
 ### GET
 
@@ -43,7 +43,7 @@
 
 # По БД:
 
-Настройка БД производится по пути tele2/tele2/settings.py, начиная с 82 страницы. 
+Настройка БД производится по пути tele2/tele2/settings.py, начиная с 82 строки. 
 Необходимо подставить свою конфигурацию базы данных, пример заполнения уже приведен.
 
 # Запуск серевера
@@ -59,6 +59,8 @@ python manage.py runserver
 # Текущий список ресурсов локального сервера
 
 http://127.0.0.1:8000/api/classifier/health/
+
 http://127.0.0.1:8000/api/classifier/predict/
+
 http://127.0.0.1:8000/api/classifier/data/
 
